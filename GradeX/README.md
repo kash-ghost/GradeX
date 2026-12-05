@@ -1,39 +1,44 @@
 # 🎓 GradeX — Online Examination & Assessment Platform
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-Capstone-6366f1?style=for-the-badge](https://img.shields.io/badge/Project-Capstone-6366f1?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61dafb?style=for-the-badge](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61dafb?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933?style=for-the-badge](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge](https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge)" /> \</p>
+![Project](https://img.shields.io/badge/Project-Capstone-6366f1?style=for-the-badge)
+![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61dafb?style=for-the-badge)
+![Backend](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933?style=for-the-badge)
+![Database](https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge)
 
-\<p align="center">   A web-based examination platform where teachers create and manage exams, students take timed assessments, and administrators manage the system. \</p>
+**A full-stack examination platform for managing question banks, conducting timed exams, evaluating answers, and managing users.**
 
-\<p align="center">   🌐 \*\*Live Application:\*\* [https://grade-x-kappa.vercel.app/](https://grade-x-kappa.vercel.app/)     ⚙️ \*\*Backend API:\*\* [https://gradex-uivt.onrender.com/api](https://gradex-uivt.onrender.com/api) \</p>
+🌐 **Live Application:** [GradeX](https://grade-x-kappa.vercel.app/)
+
+⚙️ **Backend API:** [Render API](https://gradex-uivt.onrender.com/api)
 
 ---
 
 ## 📌 1. About the Project
 
-**GradeX** is a full-stack Online Examination & Assessment Platform developed as a college capstone project.
+GradeX is a full-stack Online Examination & Assessment Platform developed as a college capstone project.
 
-The platform provides three types of user access:
+It provides three types of user access:
 
 - 👨‍💼 **Admin:** Manages users, classes, and platform activity.
 - 👨‍🏫 **Teacher:** Creates question banks, prepares exams, assigns classes, and evaluates written answers.
 - 👨‍🎓 **Student:** Takes scheduled examinations, submits answers, and checks results.
 
-GradeX supports automatic evaluation of objective questions and manual evaluation of written answers.
+The platform supports automatic evaluation of objective questions and manual evaluation of written answers.
 
 ## 🛠️ 2. Technology Stack
 
-| Technology    | Purpose                        |
-| ------------- | ------------------------------ |
-| React         | Frontend interface             |
-| Vite          | Frontend development and build |
-| Tailwind CSS  | UI styling                     |
-| Node.js       | Backend runtime                |
-| Express.js    | REST API                       |
-| MongoDB Atlas | Cloud database                 |
-| Mongoose      | Database management            |
-| JWT           | Authentication                 |
-| bcrypt        | Password hashing               |
-| Axios         | API communication              |
+| Technology | Purpose |
+|---|---|
+| React | Frontend interface |
+| Vite | Frontend development and build |
+| Tailwind CSS | UI styling |
+| Node.js | Backend runtime |
+| Express.js | REST API |
+| MongoDB Atlas | Cloud database |
+| Mongoose | Database management |
+| JWT | Authentication |
+| bcrypt | Password hashing |
+| Axios | API communication |
 
 ## ✨ 3. Main Features
 
@@ -83,17 +88,17 @@ GradeX supports automatic evaluation of objective questions and manual evaluatio
 - Manage platform users and classes.
 - View basic platform statistics.
 - Monitor important platform activities.
-- Audit logs record login, exam start, submissions, and evaluations.
+- Audit logs record logins, exam starts, submissions, and evaluations.
 
 ## 👥 4. Demo Accounts
 
 The following accounts are available after running the seed script.
 
-| Role       | Email                                            | Password   |
-| ---------- | ------------------------------------------------ | ---------- |
-| 🔴 Admin   | [admin@gradex.com](mailto\:admin@gradex.com)     | admin123   |
-| 🔵 Teacher | [teacher@gradex.com](mailto\:teacher@gradex.com) | teacher123 |
-| 🟢 Student | [student@gradex.com](mailto\:student@gradex.com) | student123 |
+| Role | Email | Password |
+|---|---|---|
+| 🔴 Admin | `admin@gradex.com` | `admin123` |
+| 🔵 Teacher | `teacher@gradex.com` | `teacher123` |
+| 🟢 Student | `student@gradex.com` | `student123` |
 
 > These are demonstration credentials for testing the application.
 
@@ -114,7 +119,7 @@ git clone https://github.com/kash-ghost/GradeX.git
 cd GradeX
 ```
 
-Install dependencies:
+Install dependencies using the root package scripts:
 
 ```bash
 npm run install-all
@@ -143,44 +148,44 @@ VITE_API_URL=http://localhost:5000/api
 npm run seed
 ```
 
-⚠️ **Important:** The seed script clears existing application data before inserting demo data. Use it only with a database intended for testing.
+⚠️ **Warning:** The seed script clears existing application data before inserting demo data. Use it only with a database intended for testing.
 
 ### Start the Application
 
-Open two terminals.
+Run the backend and frontend in separate terminals:
 
-**Terminal 1 — Backend**
+**Backend**
 
 ```bash
 npm run dev:server
 ```
 
-**Terminal 2 — Frontend**
+**Frontend**
 
 ```bash
 npm run dev:client
 ```
 
-Open the application:
-
-- Frontend: [http://localhost:5173](http://localhost:5173)
-- Backend: [http://localhost:5000](http://localhost:5000)
+- Frontend: http://localhost:5173
+- Backend: http://localhost:5000
 
 ## ☁️ 6. Deployment
 
 GradeX is deployed using MongoDB Atlas, Render, and Vercel.
 
-| Service  | Platform      | Purpose                   |
-| -------- | ------------- | ------------------------- |
-| Database | MongoDB Atlas | Cloud database            |
-| Backend  | Render        | Express API hosting       |
-| Frontend | Vercel        | React application hosting |
+| Service | Platform | Purpose |
+|---|---|---|
+| Database | MongoDB Atlas | Cloud database |
+| Backend | Render | Express API hosting |
+| Frontend | Vercel | React application hosting |
 
-### Deployment Links
+### Live Deployment
 
-- 🌐 **Frontend:** [https://grade-x-kappa.vercel.app/](https://grade-x-kappa.vercel.app/)
-- ⚙️ **Backend:** [https://gradex-uivt.onrender.com/](https://gradex-uivt.onrender.com/)
-- 🔗 **API Base URL:** [https://gradex-uivt.onrender.com/api](https://gradex-uivt.onrender.com/api)
+| Component | URL |
+|---|---|
+| 🌐 Frontend | https://grade-x-kappa.vercel.app/ |
+| ⚙️ Backend | https://gradex-uivt.onrender.com/ |
+| 🔗 API | https://gradex-uivt.onrender.com/api |
 
 ### Environment Configuration
 
@@ -233,17 +238,17 @@ GradeX/
 
 ## 🗄️ 8. Database Models
 
-| Model          | Purpose                                    |
-| -------------- | ------------------------------------------ |
-| User           | Stores user information and roles          |
-| Class          | Stores class information                   |
-| Question       | Stores question bank data                  |
-| Exam           | Stores examination details                 |
-| ExamQuestion   | Stores questions assigned to exams         |
-| ExamAssignment | Connects exams with classes                |
-| ExamAttempt    | Tracks student examination attempts        |
-| Answer         | Stores submitted answers and awarded marks |
-| AuditLog       | Records important platform activities      |
+| Model | Purpose |
+|---|---|
+| User | Stores user information and roles |
+| Class | Stores class information |
+| Question | Stores question bank data |
+| Exam | Stores examination details |
+| ExamQuestion | Stores questions assigned to exams |
+| ExamAssignment | Connects exams with classes |
+| ExamAttempt | Tracks student examination attempts |
+| Answer | Stores submitted answers and awarded marks |
+| AuditLog | Records important platform activities |
 
 ## 🔒 9. Security Implementation
 
@@ -267,14 +272,14 @@ GradeX/
 
 ## 🧪 11. Application Testing
 
-The deployed application has been tested using all three demo roles:
+The deployed application has been tested using all three demo roles.
 
-- ✅ Admin login
-- ✅ Teacher login
-- ✅ Student login
-- ✅ MongoDB Atlas connection
-- ✅ Demo data seeding
-- ✅ Frontend-to-backend communication
+- ![Passed](https://img.shields.io/badge/Admin-Login%20Test-success)
+- ![Passed](https://img.shields.io/badge/Teacher-Login%20Test-success)
+- ![Passed](https://img.shields.io/badge/Student-Login%20Test-success)
+- ![Passed](https://img.shields.io/badge/MongoDB-Connected-success)
+- ![Passed](https://img.shields.io/badge/Seed-Completed-success)
+- ![Passed](https://img.shields.io/badge/API-Connected-success)
 
 ## 🎯 12. Project Objective
 
@@ -284,11 +289,8 @@ It reduces manual examination management, provides automated objective evaluatio
 
 ---
 
-\<p align="center">
-&#x20; \*\*GRADE X\*\*
+## 🎓 GradeX
 
-*A smarter approach to online examinations.*
+**A smarter approach to online examinations.**
 
-Built with React, Node.js, Express, and MongoDB.
-
-\</p>
+*Built with React, Node.js, Express, and MongoDB.*
